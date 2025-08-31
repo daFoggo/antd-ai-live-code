@@ -1,0 +1,8 @@
+onlyBuiltDependencies:
+  - '@antv/l7-react'
+  - core-js
+  - core-js-pure
+  - es5-ext
+  - esbuild
+  - puppeteer-core
+  - unrs-resolver
